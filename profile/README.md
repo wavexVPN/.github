@@ -4,12 +4,12 @@
 
 <p align="center">
   <a href="https://waveinno.com"><img alt="by WAVEINNO" src="https://img.shields.io/badge/by-WAVEINNO-22B8FF?style=flat-square&labelColor=0B1530"></a>
-  <img alt="Licence: Apache-2.0" src="https://img.shields.io/badge/licence-Apache--2.0-2F6BFF?style=flat-square&labelColor=0B1530">
+  <img alt="Licence: BSL 1.1" src="https://img.shields.io/badge/licence-BSL%201.1-2F6BFF?style=flat-square&labelColor=0B1530">
   <img alt="Post-quantum: ML-KEM-768" src="https://img.shields.io/badge/post--quantum-ML--KEM--768-22B8FF?style=flat-square&labelColor=0B1530">
   <img alt="Status: pre-1.0" src="https://img.shields.io/badge/status-pre--1.0-5D7296?style=flat-square&labelColor=0B1530">
 </p>
 
-<h3 align="center">An open-source VPN protocol, post-quantum from the first packet,<br>with a gateway anyone can run.</h3>
+<h3 align="center">A source-available VPN protocol, post-quantum from the first packet,<br>with a gateway anyone can run.</h3>
 
 <br>
 
