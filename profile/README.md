@@ -34,7 +34,7 @@ against a future quantum computer, and a server you can install on your own mach
 | **[WAVEX Gateway](https://github.com/wavexVPN/wavex#run-your-own-server)** | The server, for your VPS, dedicated server, data centre or cloud. |
 | **[WAVEX CLI](https://github.com/wavexVPN/wavex/tree/main/cli)** | The `wavex` command for Linux servers, routers and testing. |
 | **[WAVEX Connect](https://github.com/wavexVPN/wavex-connect)** | The WAVEX app. **Windows preview: [download](https://github.com/wavexVPN/wavex-connect/releases/latest)**; macOS, Linux, Android and iOS *(planned)*. |
-| **[WAVEX SDK](https://github.com/wavexVPN/wavex-sdk)** | WAVEX inside your own applications *(planned)*. |
+| **[WAVEX SDK](https://github.com/wavexVPN/wavex-sdk)** | WAVEX inside your own apps: a C library for any language. **Windows preview: [download](https://github.com/wavexVPN/wavex-sdk/releases/latest)**; mobile *(planned)*. |
 | **WAVEX Network** | Gateways run by WAVEINNO and other providers, so no one depends on one *(planned)*. |
 
 ## Beyond VPN
