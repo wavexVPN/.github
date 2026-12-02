@@ -29,13 +29,13 @@ against a future quantum computer, and a server you can install on your own mach
 
 | | |
 |---|---|
-| **WAVEX Protocol** | The open specification: handshake, packets, timers. |
-| **WAVEX Core** | The protocol engine. |
-| **WAVEX Gateway** | The server, for your VPS, dedicated server, data centre or cloud. |
-| **WAVEX CLI** | The `wavex` command for Linux servers, routers and testing. |
-| **WAVEX Connect** | Apps for Windows, macOS, Linux, Android and iOS. |
-| **WAVEX SDK** | WAVEX inside your own applications. |
-| **WAVEX Network** | Gateways run by WAVEINNO and other providers, so no one depends on one. |
+| **[WAVEX Protocol](https://github.com/wavexVPN/wavex#readme)** | The open specification: handshake, packets, timers. |
+| **[WAVEX Core](https://github.com/wavexVPN/wavex/tree/main/core)** | The protocol engine. |
+| **[WAVEX Gateway](https://github.com/wavexVPN/wavex#run-your-own-server)** | The server, for your VPS, dedicated server, data centre or cloud. |
+| **[WAVEX CLI](https://github.com/wavexVPN/wavex/tree/main/cli)** | The `wavex` command for Linux servers, routers and testing. |
+| **[WAVEX Connect](https://github.com/wavexVPN/wavex-connect)** | Apps for Windows, macOS, Linux, Android and iOS *(planned)*. |
+| **[WAVEX SDK](https://github.com/wavexVPN/wavex-sdk)** | WAVEX inside your own applications *(planned)*. |
+| **WAVEX Network** | Gateways run by WAVEINNO and other providers, so no one depends on one *(planned)*. |
 
 ## Beyond VPN
 
@@ -47,11 +47,14 @@ providers.
 
 WAVEX is pre-1.0 and **not yet independently audited**. Before it is called production-ready it will have a
 specification complete enough for independent implementations, a formal model of its handshake, an independent
-cryptographic audit, and signed, reproducible releases. We will publish each as it happens.
+cryptographic audit, and signed, reproducible releases. We will publish each as it happens, in the
+[roadmap](https://github.com/wavexVPN/wavex/blob/main/ROADMAP.md).
 
-## Source
+## Get involved
 
-The repositories open with the first public release. Follow this organisation to hear when.
+Read [how WAVEX works](https://github.com/wavexVPN/wavex#readme), see [where it is going](https://github.com/wavexVPN/wavex/blob/main/ROADMAP.md),
+and [contribute](https://github.com/wavexVPN/wavex/blob/main/CONTRIBUTING.md). Found a security problem? Report it
+privately: [SECURITY.md](https://github.com/wavexVPN/wavex/blob/main/SECURITY.md).
 
 <br>
 
